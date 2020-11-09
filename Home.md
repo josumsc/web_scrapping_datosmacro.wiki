@@ -34,13 +34,13 @@ All of this sites can show data for different dates passing the GET parameter "d
 
 To do the scrapping we have used Beautiful Soup 4, and used the id's from the main tables, and added it to a global object that we later convert into a numpy array to convert it into a csv file.
 
-Can be found at the folder src.
+Can be found at the folder `src/`.
 
 ## 3. Visualization of the dataset.
 
 A simple representation of the dataset, as a time series showing the 3 different prices (OPEC, Brent and WTI), along with the R code to generate it.
 
-Can be found at the folder visualization.
+Can be found at the folder `visualization/`.
 
 ## 4. Document for our professor.
 
