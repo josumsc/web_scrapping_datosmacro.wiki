@@ -10,7 +10,7 @@ Developed by Josu Alonso Castanedo and Emmanuel Rodríguez Belmonte.
 
 ## 1. Dataset oil_prices.csv.
 
-The dataset consist in the date and the price of oil by 3 different indexes:
+The dataset consist in the date (from January 1st 2000 to October 31st 2020) and the price of oil by 3 different indexes:
 
 * **OPEC**: The price at which the Orgnaization of the Petroleum Exporting Countries, formed by Qatar (1961), Indonesia (1962), Libya (1962), the United Arab Emirates (1967), Algeria (1969), Nigeria (1971), Ecuador (1973), Gabon (1975), Angola (2007), Equatorial Guinea (2017) and Congo (2018) sells the oil. More info at: https://www.opec.org/opec_web/en/.
 
