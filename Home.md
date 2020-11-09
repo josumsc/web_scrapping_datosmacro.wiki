@@ -36,7 +36,7 @@ Can be found at the folder src.
 
 ## 3. Visualization of the dataset.
 
-A simple representation of the dataset, as a time series showing the 3 different prices (OPEC, Brent and WTI).
+A simple representation of the dataset, as a time series showing the 3 different prices (OPEC, Brent and WTI), along with the R code to generate it.
 
 Can be found at the folder visualization.
 
