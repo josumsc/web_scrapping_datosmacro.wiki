@@ -20,7 +20,7 @@ The dataset consist in the date (from January 1st 2000 to October 31st 2020) and
 
 The dataset is licensed under CC4NC and can be found in Zenodo (https://zenodo.org/record/4245213#.X6mCmmhKjIU) with the DOI 10.5281/zenodo.4245213.
 
-Can be found at the folder data.
+Can be found at the folder `data/`.
 
 ## 2. The scrapping program code.
 
@@ -44,4 +44,4 @@ Can be found at the folder `visualization/`.
 
 ## 4. Document for our professor.
 
-It's a document answering some questions for our professor.
+It's a document answering some questions for our professor, located at the folder `pdf/`.
