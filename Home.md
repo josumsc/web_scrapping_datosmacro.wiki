@@ -18,6 +18,8 @@ The dataset consist in the date and the price of oil by 3 different indexes:
 
 * **WTI**: West Texas Intermediate. The price at which the Texas state and the south of Oklahoma sell the oil. More info at: https://www.investopedia.com/terms/w/wti.asp.
 
+The dataset is licensed under CC4NC and can be found in Zenodo (https://zenodo.org/record/4245213#.X6mCmmhKjIU) with the DOI 10.5281/zenodo.4245213.
+
 Can be found at the folder data.
 
 ## 2. The scrapping program code.
